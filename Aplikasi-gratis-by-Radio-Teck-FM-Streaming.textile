@@ -29,3 +29,5 @@ Links: "Kalkulator":https://play.google.com/store/apps/details?id=com.wCalculato
 Links: "Simulator Kasus":https://play.google.com/store/apps/details?id=com.wCaseSimulator_9233201
 
 Links: "Aplikasi Dipankara Theravada Centre":https://play.google.com/store/apps/details?id=com.wDipankaraTheravadaCentre_12139009
+
+Links: "Cookie Game":https://play.google.com/store/apps/details?id=com.wGamesCookie_8957836
