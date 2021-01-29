@@ -31,3 +31,5 @@ Links: "Simulator Kasus":https://play.google.com/store/apps/details?id=com.wCase
 Links: "Aplikasi Dipankara Theravada Centre":https://play.google.com/store/apps/details?id=com.wDipankaraTheravadaCentre_12139009
 
 Links: "Cookie Game":https://play.google.com/store/apps/details?id=com.wGamesCookie_8957836
+
+Links: "Teka-teki permainan":https://play.google.com/store/apps/details?id=com.wGamePuzzle_12666410
