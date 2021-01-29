@@ -59,3 +59,5 @@ Links: "Messenger Dengan Panggilan Video":https://play.google.com/store/apps/det
 Links: "Aplikasi Mobilteck Quiz":https://play.google.com/store/apps/details?id=com.tjungteck.mobilteckquiz
 
 Links: "Keyboard Foto":https://play.google.com/store/apps/details?id=com.wPhotokeyboard_12274188
+
+Links: "Psikologi Kepribadian":https://play.google.com/store/apps/details?id=com.wPertanyaanKepribadian_8935698
