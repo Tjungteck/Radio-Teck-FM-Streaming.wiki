@@ -57,3 +57,5 @@ Links: "Loker Sebelumnya Suka":https://play.google.com/store/apps/details?id=com
 Links: "Messenger Dengan Panggilan Video":https://play.google.com/store/apps/details?id=com.wMessengerWithVedioCalls_12438330
 
 Links: "Aplikasi Mobilteck Quiz":https://play.google.com/store/apps/details?id=com.tjungteck.mobilteckquiz
+
+Links: "Keyboard Foto":https://play.google.com/store/apps/details?id=com.wPhotokeyboard_12274188
