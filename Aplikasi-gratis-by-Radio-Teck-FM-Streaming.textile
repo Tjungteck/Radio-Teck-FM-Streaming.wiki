@@ -33,3 +33,5 @@ Links: "Aplikasi Dipankara Theravada Centre":https://play.google.com/store/apps/
 Links: "Cookie Game":https://play.google.com/store/apps/details?id=com.wGamesCookie_8957836
 
 Links: "Teka-teki permainan":https://play.google.com/store/apps/details?id=com.wGamePuzzle_12666410
+
+Links: "Game Memancing":https://play.google.com/store/apps/details?id=com.wGamesMemancing_8938680
