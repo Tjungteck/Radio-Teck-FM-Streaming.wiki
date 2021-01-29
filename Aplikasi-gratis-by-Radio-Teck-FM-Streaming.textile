@@ -5,3 +5,5 @@ Link : "A Row games":https://play.google.com/store/apps/details?id=com.wARowgame
 Links : "Aplikasi Messenger":https://play.google.com/store/apps/details?id=com.wMessenger_9094083
 
 Links: "Pedometer aplikasi":https://play.google.com/store/apps/details?id=com.wPedometer_9109989
+
+Links: "Aplikasi Pencarian Kata":https://play.google.com/store/apps/details?id=com.wPencarianKata_9258514
