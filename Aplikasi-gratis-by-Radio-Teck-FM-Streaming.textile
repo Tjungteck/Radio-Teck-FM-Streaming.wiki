@@ -21,3 +21,5 @@ Links: "Streaming Radio FM Teck":https://play.google.com/store/apps/details?id=c
 Links: "Panggilan Video & Obrolan":https://play.google.com/store/apps/details?id=com.wVideoChat_9083918
 
 Links: "Arcade terbang jauh":https://play.google.com/store/apps/details?id=com.wArcadeTerbang_8935409
+
+Links: "Pengembangan Aplikasi Aplikasi Browser":https://play.google.com/store/apps/details?id=com.wBrowserApp_9300166
