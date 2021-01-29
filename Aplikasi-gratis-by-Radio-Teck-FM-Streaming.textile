@@ -61,3 +61,5 @@ Links: "Aplikasi Mobilteck Quiz":https://play.google.com/store/apps/details?id=c
 Links: "Keyboard Foto":https://play.google.com/store/apps/details?id=com.wPhotokeyboard_12274188
 
 Links: "Psikologi Kepribadian":https://play.google.com/store/apps/details?id=com.wPertanyaanKepribadian_8935698
+
+Links: "Radio Teck Streaming FM":https://play.google.com/store/apps/details?id=com.wRadioTeckFMStreamingPsikologi_12073347
