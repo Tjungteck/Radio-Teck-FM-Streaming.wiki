@@ -17,3 +17,5 @@ Links: "Tebak gambarnya":https://play.google.com/store/apps/details?id=com.tjung
 Links: "Streaming Radio FM Teck":https://play.google.com/store/apps/details?id=com.wRadioTeckFMStreaming_8879011
 
 Links: "Streaming Radio FM Teck":https://play.google.com/store/apps/details?id=com.wRadioTeckFMStreamingPsikologi_9700611
+
+Links: "Panggilan Video & Obrolan":https://play.google.com/store/apps/details?id=com.wVideoChat_9083918
