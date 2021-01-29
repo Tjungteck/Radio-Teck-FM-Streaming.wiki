@@ -25,3 +25,5 @@ Links: "Arcade terbang jauh":https://play.google.com/store/apps/details?id=com.w
 Links: "Pengembangan Aplikasi Aplikasi Browser":https://play.google.com/store/apps/details?id=com.wBrowserApp_9300166
 
 Links: "Kalkulator":https://play.google.com/store/apps/details?id=com.wCalculator_8938437
+
+Links: "Simulator Kasus":https://play.google.com/store/apps/details?id=com.wCaseSimulator_9233201
