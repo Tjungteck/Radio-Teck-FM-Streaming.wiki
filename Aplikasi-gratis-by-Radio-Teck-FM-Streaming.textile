@@ -9,3 +9,5 @@ Links: "Pedometer aplikasi":https://play.google.com/store/apps/details?id=com.wP
 Links: "Aplikasi Pencarian Kata":https://play.google.com/store/apps/details?id=com.wPencarianKata_9258514
 
 Links : "Editor Foto":https://play.google.com/store/apps/details?id=com.wPhotoEditor_9091083
+
+Links : "Kuis Psikologi":https://play.google.com/store/apps/details?id=com.wQUIZ_8935469
