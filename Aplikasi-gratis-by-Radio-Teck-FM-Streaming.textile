@@ -39,3 +39,5 @@ Links: "Game Memancing":https://play.google.com/store/apps/details?id=com.wGames
 Links: "Game Terbang ke Bawah":https://play.google.com/store/apps/details?id=com.wGamesFlightDown_8938711
 
 Links: "Game Ghost":https://play.google.com/store/apps/details?id=com.wGamesGhost_8957688
+
+Links: "Game Halloween":https://play.google.com/store/apps/details?id=com.wGamesHalloween_8935601
