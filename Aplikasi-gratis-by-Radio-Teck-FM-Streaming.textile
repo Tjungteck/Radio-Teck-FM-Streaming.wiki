@@ -55,3 +55,5 @@ Links: "Konverter":https://play.google.com/store/apps/details?id=com.wKonverter_
 Links: "Loker Sebelumnya Suka":https://play.google.com/store/apps/details?id=com.wLikeeFormerlyLIKEVideo_12277752
 
 Links: "Messenger Dengan Panggilan Video":https://play.google.com/store/apps/details?id=com.wMessengerWithVedioCalls_12438330
+
+Links: "Aplikasi Mobilteck Quiz":https://play.google.com/store/apps/details?id=com.tjungteck.mobilteckquiz
