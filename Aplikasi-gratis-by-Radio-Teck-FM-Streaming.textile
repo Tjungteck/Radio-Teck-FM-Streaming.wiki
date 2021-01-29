@@ -45,3 +45,5 @@ Links: "Game Halloween":https://play.google.com/store/apps/details?id=com.wGames
 Links: "Game Mewarnai":https://play.google.com/store/apps/details?id=com.wGamesMewarnai_9163180
 
 Links: "Aplikasi game pic":https://play.google.com/store/apps/details?id=com.wPic_9108263
+
+Links: "Aplikasi pasangan game":https://play.google.com/store/apps/details?id=com.wPair_9100362
