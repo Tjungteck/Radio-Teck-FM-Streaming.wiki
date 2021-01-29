@@ -35,3 +35,5 @@ Links: "Cookie Game":https://play.google.com/store/apps/details?id=com.wGamesCoo
 Links: "Teka-teki permainan":https://play.google.com/store/apps/details?id=com.wGamePuzzle_12666410
 
 Links: "Game Memancing":https://play.google.com/store/apps/details?id=com.wGamesMemancing_8938680
+
+Links: "Game Terbang ke Bawah":https://play.google.com/store/apps/details?id=com.wGamesFlightDown_8938711
