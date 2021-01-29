@@ -27,3 +27,5 @@ Links: "Pengembangan Aplikasi Aplikasi Browser":https://play.google.com/store/ap
 Links: "Kalkulator":https://play.google.com/store/apps/details?id=com.wCalculator_8938437
 
 Links: "Simulator Kasus":https://play.google.com/store/apps/details?id=com.wCaseSimulator_9233201
+
+Links: "Aplikasi Dipankara Theravada Centre":https://play.google.com/store/apps/details?id=com.wDipankaraTheravadaCentre_12139009
