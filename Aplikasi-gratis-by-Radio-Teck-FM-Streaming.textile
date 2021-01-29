@@ -15,3 +15,5 @@ Links: "Kuis Psikologi":https://play.google.com/store/apps/details?id=com.wQUIZ_
 Links: "Tebak gambarnya":https://play.google.com/store/apps/details?id=com.tjungteck.guessthepicture
 
 Links: "Streaming Radio FM Teck":https://play.google.com/store/apps/details?id=com.wRadioTeckFMStreaming_8879011
+
+Links: "Streaming Radio FM Teck":https://play.google.com/store/apps/details?id=com.wRadioTeckFMStreamingPsikologi_9700611
