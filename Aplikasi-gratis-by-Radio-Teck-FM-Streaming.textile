@@ -37,3 +37,5 @@ Links: "Teka-teki permainan":https://play.google.com/store/apps/details?id=com.w
 Links: "Game Memancing":https://play.google.com/store/apps/details?id=com.wGamesMemancing_8938680
 
 Links: "Game Terbang ke Bawah":https://play.google.com/store/apps/details?id=com.wGamesFlightDown_8938711
+
+Links: "Game Ghost":https://play.google.com/store/apps/details?id=com.wGamesGhost_8957688
